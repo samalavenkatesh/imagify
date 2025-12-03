@@ -10,192 +10,112 @@
 [![Vite](https://img.shields.io/badge/Vite-6.2.0-646CFF?style=for-the-badge&logo=vite&logoColor=white&labelColor=20232A)](https://vitejs.dev/)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.0.15-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white&labelColor=20232A)](https://tailwindcss.com/)
 [![Express.js](https://img.shields.io/badge/Express-4.18.0-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-
-
-
-[![GitHub stars](https://img.shields.io/github/stars/singh04ayush/imagify?style=social)](https://github.com/singh04ayush/imagify/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/singh04ayush/imagify?style=social)](https://github.com/singh04ayush/imagify/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/singh04ayush/imagify?style=social)](https://github.com/singh04ayush/imagify/issues)
-
----
+ 
 
 </div>
 
-## ✨ Features
+# 🖼️ AI Text-to-Image Generator (MERN Stack)
 
-- 🚀 **Fast Processing**: Optimized for performance
-- 📱 **Responsive Design**: Works on all devices
-- 🔒 **Secure Processing**: Your images stay private
-- 💡 **AI**: AI-powered Images
+A full-stack **AI-powered text-to-image generator** built using the **MERN stack** (MongoDB, Express.js, React.js, Node.js).  
+Users can enter a text prompt and instantly generate AI-created images.
 
+## 🚀 Features
 
+- ✨ **AI image generation** from user-provided text prompts  
+- 🖥️ **Responsive React UI** for smooth and interactive experience  
+- 🔗 **RESTful APIs** to handle prompt requests and store generated images  
+- 🗄️ **MongoDB database** to manage user prompts and image records  
+- ⚡ **Express & Node backend** that connects frontend with AI image service  
+- 🔐 (Optional) User authentication system for personalized history
 
-## 🚀 Quick Start
+## 🧰 Tech Stack
 
-<div align="left">
+**Frontend:** React.js, Tailwind CSS  
+**Backend:** Node.js, Express.js  
+**Database:** MongoDB Atlas  
+**AI Engine:** External AI image-generation API  
+**Version Control:** Git & GitHub
 
-### Prerequisites
-- Node.js (v18 or higher)
-- npm (v9 or higher)
-- Git
+## 📦 Installation
 
-</div>
-
-### 1. Clone the Repository
+### 1. Clone the repository
 ```bash
-git clone https://github.com/singh04ayush/imagify.git
-cd imagify
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
 ```
 
-### 2. Backend Setup
+### 2. Install dependencies
+
+#### Backend:
 ```bash
-# Navigate to server directory
-cd server
-
-# Install dependencies
+cd backend
 npm install
+```
 
-# Create .env file in the server directory
-touch .env
+#### Frontend:
+```bash
+cd frontend
+npm install
+```
 
-# Add the following environment variables to .env:
+## 🔧 Environment Variables
+
+Create a `.env` file in the **backend** folder:
+
+```env
+MONGO_URI=your_mongodb_url
+AI_API_KEY=your_api_key
 PORT=5000
-MONGODB_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret_key
-CLIPDROP_API=your_clipdrop_api_key
-
-# Start the server
-npm run server
 ```
 
-#### Backend Environment Variables Explanation
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `PORT` | Server port number | `5000` |
-| `MONGODB_URI` | MongoDB connection string | `mongodb+srv://username:password@cluster.mongodb.net/imagify` |
-| `JWT_SECRET` | Secret key for JWT authentication | `your-secret-key-here` |
-| `CLIPDROP_API` | API key for ClipDrop image generation | `your-clipdrop-api-key` |
+## ▶️ Running the Project
 
-### 3. Frontend Setup
+### Start Backend
 ```bash
-# Open a new terminal
-# Navigate to client directory
-cd client
+cd backend
+npm run start
+```
 
-# Install dependencies
-npm install
-
-# If vite not installed
-npm install vite@latest
-
-# Create .env file in the client directory
-touch .env
-
-# Add the following environment variable to .env:
-VITE_BACKEND_URL=http://localhost:5000
-
-# Start the development server
+### Start Frontend
+```bash
+cd frontend
 npm run dev
 ```
 
-#### Frontend Environment Variables Explanation
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `VITE_BACKEND_URL` | Backend API URL | `http://localhost:5000` |
+Your app will run at:  
+**Frontend:** http://localhost:5173  
+**Backend:** http://localhost:5000  
 
-### 4. Access the Application
-- Frontend: `http://localhost:5173`
-- Backend API: `http://localhost:5000`
+## 📜 API Routes
 
-> **Important Notes**: 
-> - Never commit your `.env` files to version control
-> - Make sure to replace the example values with your actual configuration
-> - The CLIPDROP_API key can be obtained from [ClipDrop API](https://clipdrop.co/apis)
-> - Keep your JWT_SECRET secure and use a strong random string
+### **POST /api/generate**
+Generates an image based on text input.
 
-<div align="center">
+### **GET /api/images**
+Fetches previously generated images.
 
-### Development Scripts
+## 📂 Project Structure
 
-| Command | Description |
-|---------|-------------|
-| `npm run server` | Starts backend |
-| `npm run dev` | Starts frontend |
+```
+/backend
+  ├── controllers
+  ├── routes
+  ├── models
+  └── server.js
 
-### Environment Variables
-
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `PORT` | Server port | 5000 |
-| `MONGODB_URI` | MongoDB connection string | - |
-| `JWT_SECRET` | JWT secret key | - |
-
-</div>
-
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Frontend
-![React](https://img.shields.io/badge/React-19.0.0-61DAFB?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-6.2.0-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.0.15-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-20.0.0-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-4.18.0-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-6.0.0-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-</div>
+/frontend
+  ├── src
+  ├── components
+  ├── pages
+  └── App.jsx
+```
 
 ## 🤝 Contributing
 
-<div align="center">
+Pull requests are welcome.
 
-We welcome contributions! Here's how you can help:
+## 📄 License
 
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
-[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
+MIT License
+ 
 
-</div>
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-<div align="center">
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-</div>
-
-## 🙏 Acknowledgment
-
-<div align="center">
-
-| Resource | Description |
-|----------|-------------|
-| [Heroicons](https://heroicons.com/) | Beautiful icons |
-| [TailwindCSS](https://tailwindcss.com/) | Utility-first CSS framework |
-| [React Community](https://reactjs.org/community) | Amazing React ecosystem |
-
-</div>
-
----
-
-<div align="center">
-
-### Contributed with ❤️ by [singh04ayush] & [ phoenixdev100 ] 
-DEC 2025
-
-[![GitHub Follow](https://img.shields.io/github/followers/singh04ayush?style=social)](https://github.com/singh04ayush)
-
-</div> 
